@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSBPM Health Device Portfolio</title>
+  <meta
+    name="description"
+    content="A professional portfolio website for a connected smart blood pressure monitoring device with ECG, heart rate, SpO2, and cloud telemetry."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="#top" aria-label="CSBPM home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M10 24c0-7.7 6.3-14 14-14 5.8 0 10.9 3.5 13 8.9" />
+              <path d="M38 24c0 7.7-6.3 14-14 14-5.8 0-10.9-3.5-13-8.9" />
+              <path d="M14 24h6l3-6 4 12 3-6h4" />
+            </svg>
+          </span>
+          <span>
+            <strong>CSBPM</strong>
+            <small>Connected Smart Health Device</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav">
+          <a href="#overview">Overview</a>
+          <a href="#system">System</a>
+          <a href="#visuals">Visualization</a>
+          <a href="about.html">About</a>
+          <a href="#team">Team</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="nav-cta" href="#contact">Request Demo</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="kicker">Biomedical Innovation Portfolio</p>
+            <h1>
+              A connected vital-sign platform designed for
+              <span>professional remote monitoring.</span>
+            </h1>
+            <p class="hero-text">
+              This project presents an ESP32-based smart blood pressure and wellness device
+              that combines cuff pressure sensing, ECG capture, heart-rate tracking, SpO2
+              monitoring, and secure cloud messaging into one hospital-inspired experience.
+            </p>
+
+            <div class="hero-actions">
+              <a class="primary-btn" href="#overview">Explore Project</a>
+              <a class="secondary-btn" href="#visuals">View Dashboard</a>
+            </div>
+
+            <div class="hero-metrics">
+              <article class="metric-card reveal">
+                <span>Core Signals</span>
+                <strong class="counter" data-target="4">0</strong>
+                <p>Blood pressure, ECG, heart rate, and oxygen saturation.</p>
+              </article>
+              <article class="metric-card reveal">
+                <span>Connected Stack</span>
+                <strong class="counter" data-target="24">0</strong>
+                <p>Sensor, firmware, wireless, and dashboard flows working together.</p>
+              </article>
+              <article class="metric-card reveal">
+                <span>Smart Workflow</span>
+                <strong>MQTT</strong>
+                <p>Live device telemetry published to a secure cloud architecture.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" id="hero-visual">
+            <div class="device-card floating">
+              <div class="device-topline">
+                <span class="dot active"></span>
+                <span>Live Session</span>
+                <span class="status-pill">Monitoring</span>
+              </div>
+
+              <div class="device-screen">
+                <div class="screen-gauge">
+                  <svg viewBox="0 0 120 120" class="ring-chart" aria-hidden="true">
+                    <circle cx="60" cy="60" r="46"></circle>
+                    <circle cx="60" cy="60" r="46" class="progress-ring"></circle>
+                  </svg>
+                  <div>
+                    <strong>124/79</strong>
+                    <span>mmHg</span>
+                  </div>
+                </div>
+
+                <div class="screen-stats">
+                  <div>
+                    <span>Heart Rate</span>
+                    <strong>78 BPM</strong>
+                  </div>
+                  <div>
+                    <span>SpO2</span>
+                    <strong>98%</strong>
+                  </div>
+                  <div>
+                    <span>ECG</span>
+                    <strong>Stable</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="signal-strip">
+                <div class="signal-line"></div>
+              </div>
+            </div>
+
+            <div class="glass-panel panel-a floating">
+              <span>Pressure Sensor</span>
+              <strong>HX710B</strong>
+            </div>
+            <div class="glass-panel panel-b floating">
+              <span>Pulse Oximeter</span>
+              <strong>MAX30105</strong>
+            </div>
+            <div class="glass-panel panel-c floating">
+              <span>Cloud Channel</span>
+              <strong>HiveMQ TLS</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-band">
+        <div class="container trust-grid reveal">
+          <div>
+            <strong>Embedded Control</strong>
+            <span>ESP32, inflation valve logic, measurement sequencing</span>
+          </div>
+          <div>
+            <strong>Clinical Signals</strong>
+            <span>Oscillometric blood pressure, ECG smoothing, SpO2 workflow</span>
+          </div>
+          <div>
+            <strong>Cloud Integration</strong>
+            <span>Wi-Fi publishing, MQTT topics, remote telemetry readiness</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="overview">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="kicker">Project Overview</p>
+            <h2>A portfolio presentation built around patient-centered health technology.</h2>
+            <p>
+              The website frames the device as a modern healthcare innovation: clear,
+              trustworthy, data-focused, and ready for academic, startup, or engineering
+              showcase use.
+            </p>
+          </div>
+
+          <div class="overview-grid">
+            <article class="info-card reveal">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3v18M3 12h18" />
+                </svg>
+              </div>
+              <h3>Integrated Measurement</h3>
+              <p>
+                One device combines pressure acquisition, pulse sensing, ECG capture, and
+                oxygen saturation monitoring to reduce fragmentation in patient assessment.
+              </p>
+            </article>
+
+            <article class="info-card reveal">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 18h16M6 18V8l6-4 6 4v10" />
+                </svg>
+              </div>
+              <h3>Hospital-Inspired UI</h3>
+              <p>
+                The interface uses calm medical colors, spacious layout, dashboard modules,
+                soft depth, and structured navigation inspired by international health brands.
+              </p>
+            </article>
+
+            <article class="info-card reveal">
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h5l2-4 3 8 2-4h4" />
+                </svg>
+              </div>
+              <h3>Remote Readiness</h3>
+              <p>
+                Secure MQTT communication and live value publishing make the concept suitable
+                for connected care, remote supervision, and future health dashboard expansion.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section system-section" id="system">
+        <div class="container system-grid">
+          <div class="system-copy reveal">
+            <p class="kicker">System Architecture</p>
+            <h2>From sensors to cloud delivery, every layer is presented clearly.</h2>
+            <p>
+              The project code shows a complete firmware flow: sensor initialization,
+              inflation/deflation state handling, signal smoothing, finger detection,
+              telemetry publishing, and cloud communication over Wi-Fi.
+            </p>
+
+            <div class="check-list">
+              <div><span></span>Pressure sensor calibration for oscillometric processing</div>
+              <div><span></span>MAX30105-based heart rate and oxygen saturation capture</div>
+              <div><span></span>ECG smoothing and beat interval estimation</div>
+              <div><span></span>Secure publish/subscribe workflow using HiveMQ Cloud</div>
+            </div>
+          </div>
+
+          <div class="architecture-card reveal">
+            <div class="architecture-node">
+              <strong>Sensor Layer</strong>
+              <span>HX710B, MAX30105, ECG inputs</span>
+            </div>
+            <div class="flow-line"></div>
+            <div class="architecture-node">
+              <strong>Embedded Logic</strong>
+              <span>ESP32 state machine, signal filtering, control pins</span>
+            </div>
+            <div class="flow-line"></div>
+            <div class="architecture-node">
+              <strong>Connectivity</strong>
+              <span>Wi-Fi + secure MQTT messaging</span>
+            </div>
+            <div class="flow-line"></div>
+            <div class="architecture-node">
+              <strong>Clinical Dashboard</strong>
+              <span>Remote visualization and status reporting</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section visuals-section" id="visuals">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="kicker">Data Visualization</p>
+            <h2>Professional visuals that make the technical value instantly visible.</h2>
+            <p>
+              This section turns the raw engineering work into presentation-ready storytelling,
+              with animated charts, KPI blocks, and device intelligence panels.
+            </p>
+          </div>
+
+          <div class="visuals-grid">
+            <article class="chart-card chart-wide reveal">
+              <div class="card-heading">
+                <div>
+                  <span>Real-Time Pressure Curve</span>
+                  <h3>Cuff Pressure and Pulse Oscillation</h3>
+                </div>
+                <div class="mini-tag">Live Mockup</div>
+              </div>
+              <svg viewBox="0 0 640 260" class="line-chart" aria-label="Pressure chart">
+                <defs>
+                  <linearGradient id="chartGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#1ab6c9"></stop>
+                    <stop offset="100%" stop-color="#1fd69a"></stop>
+                  </linearGradient>
+                </defs>
+                <path class="grid-path" d="M40 35H600 M40 85H600 M40 135H600 M40 185H600 M40 235H600"></path>
+                <path
+                  class="data-path"
+                  d="M40 210 C75 190, 95 120, 125 82 S185 45, 220 58 S280 120, 310 146 S365 158, 400 140 S458 94, 490 116 S545 168, 600 132"
+                ></path>
+                <path
+                  class="pulse-path"
+                  d="M40 182 L86 182 L96 167 L108 197 L122 144 L137 205 L150 182 L198 182 L208 172 L220 194 L236 153 L248 184 L280 182 L300 182 L314 160 L332 201 L348 142 L362 200 L380 182 L430 182 L446 170 L458 195 L474 150 L490 186 L530 182 L600 182"
+                ></path>
+              </svg>
+            </article>
+
+            <article class="chart-card reveal">
+              <div class="card-heading">
+                <div>
+                  <span>Clinical Snapshot</span>
+                  <h3>Vital Signs Summary</h3>
+                </div>
+              </div>
+              <div class="vitals-stack">
+                <div class="vital-row">
+                  <span>Systolic</span>
+                  <strong>124</strong>
+                  <em>mmHg</em>
+                </div>
+                <div class="vital-row">
+                  <span>Diastolic</span>
+                  <strong>79</strong>
+                  <em>mmHg</em>
+                </div>
+                <div class="vital-row">
+                  <span>SpO2</span>
+                  <strong>98</strong>
+                  <em>%</em>
+                </div>
+                <div class="vital-row">
+                  <span>Heart Rate</span>
+                  <strong>78</strong>
+                  <em>bpm</em>
+                </div>
+              </div>
+            </article>
+
+            <article class="chart-card reveal">
+              <div class="card-heading">
+                <div>
+                  <span>Readiness Score</span>
+                  <h3>Prototype Maturity</h3>
+                </div>
+              </div>
+              <div class="progress-list">
+                <div class="progress-item" style="--value: 88%;">
+                  <label>Firmware Integration</label>
+                  <div class="progress-bar"><span></span></div>
+                </div>
+                <div class="progress-item" style="--value: 82%;">
+                  <label>Sensor Coordination</label>
+                  <div class="progress-bar"><span></span></div>
+                </div>
+                <div class="progress-item" style="--value: 76%;">
+                  <label>Cloud Telemetry</label>
+                  <div class="progress-bar"><span></span></div>
+                </div>
+                <div class="progress-item" style="--value: 72%;">
+                  <label>Presentation Design</label>
+                  <div class="progress-bar"><span></span></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section team-section" id="team">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="kicker">About The Team</p>
+            <h2>A multidisciplinary team structure for a serious health-tech portfolio.</h2>
+            <p>
+              The website includes a team section because strong health innovation is not only
+              about hardware. It is also about design clarity, trust, testing, and communication.
+            </p>
+            <p class="section-link-row">
+              <a class="inline-link" href="about.html">Open the full About page</a>
+            </p>
+          </div>
+
+          <div class="team-grid">
+            <article class="team-card reveal">
+              <div class="team-avatar">01</div>
+              <h3>Embedded Systems Lead</h3>
+              <p>
+                Responsible for ESP32 firmware, sensor orchestration, calibration logic, and
+                device-side communication reliability.
+              </p>
+            </article>
+
+            <article class="team-card reveal">
+              <div class="team-avatar">02</div>
+              <h3>Biomedical Signal Engineer</h3>
+              <p>
+                Focused on oscillometric processing, ECG smoothing, thresholding, and
+                interpreting signal quality for safer monitoring.
+              </p>
+            </article>
+
+            <article class="team-card reveal">
+              <div class="team-avatar">03</div>
+              <h3>Interface & Data Designer</h3>
+              <p>
+                Shapes the medical UI, dashboard behavior, visual hierarchy, and portfolio
+                storytelling for professional presentation.
+              </p>
+            </article>
+
+            <article class="team-card reveal">
+              <div class="team-avatar">04</div>
+              <h3>Connectivity & Deployment</h3>
+              <p>
+                Handles MQTT cloud integration, remote visibility, dashboard pathways, and
+                future-ready connected care scenarios.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process-section">
+        <div class="container process-wrap reveal">
+          <div class="section-heading">
+            <p class="kicker">Development Path</p>
+            <h2>A portfolio should show progress, not only the final interface.</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <strong>01</strong>
+              <span>Sensor selection and calibration design</span>
+            </div>
+            <div class="timeline-item">
+              <strong>02</strong>
+              <span>Measurement state machine and control logic</span>
+            </div>
+            <div class="timeline-item">
+              <strong>03</strong>
+              <span>Cloud messaging, telemetry publishing, and dashboard concept</span>
+            </div>
+            <div class="timeline-item">
+              <strong>04</strong>
+              <span>Portfolio UI, motion system, and stakeholder-ready presentation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-card reveal">
+          <div>
+            <p class="kicker">Contact & Presentation</p>
+            <h2>Ready to present this prototype like a real med-tech product.</h2>
+            <p>
+              Use this site as a polished project portfolio for graduation, competition,
+              investor introduction, or university exhibition. Team names, logos, and
+              screenshots can be added on top of this structure easily.
+            </p>
+          </div>
+          <a class="primary-btn" href="mailto:team@csbpm-health.com">team@csbpm-health.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>CSBPM Portfolio Website</p>
+        <p>Connected monitoring for blood pressure, ECG, heart rate, and SpO2.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

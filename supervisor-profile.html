@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supervisor | CSBPM</title>
+  <meta
+    name="description"
+    content="Supervisor profile page for the CSBPM smart health monitoring project."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell inner-page">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header scrolled">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="CSBPM home">
+          <span class="brand-mark">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M10 24c0-7.7 6.3-14 14-14 5.8 0 10.9 3.5 13 8.9" />
+              <path d="M38 24c0 7.7-6.3 14-14 14-5.8 0-10.9-3.5-13-8.9" />
+              <path d="M14 24h6l3-6 4 12 3-6h4" />
+            </svg>
+          </span>
+          <span>
+            <strong>CSBPM</strong>
+            <small>Connected Smart Health Device</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav">
+          <a href="index.html#overview">Overview</a>
+          <a href="about.html" class="active">About</a>
+          <a href="team-profile.html">Team</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a class="nav-cta" href="about.html">Back To About</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section profile-hero">
+        <div class="container profile-layout">
+          <div class="profile-visual reveal">
+            <div class="person-image-card supervisor-photo">
+              <div class="person-image-placeholder">
+                <span>Supervisor Photo</span>
+                <small>Replace this block with the real supervisor image</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-copy reveal">
+            <p class="kicker">Supervisor Profile</p>
+            <h1 class="inner-title">The academic supervisor who supported the project vision and technical quality.</h1>
+            <p>
+              This profile page gives your supervisor a professional space within the portfolio.
+              Add the real supervisor name, title, department, research area, and links to
+              academic or professional platforms.
+            </p>
+
+            <div class="person-meta-grid">
+              <div class="meta-pill">
+                <span>Role</span>
+                <strong>Academic and Technical Supervisor</strong>
+              </div>
+              <div class="meta-pill">
+                <span>Focus</span>
+                <strong>Biomedical systems and project guidance</strong>
+              </div>
+            </div>
+
+            <div class="social-list">
+              <a class="social-chip" href="#" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 9v8" />
+                  <path d="M7 6.5v.01" />
+                  <path d="M11 17V9" />
+                  <path d="M11 12.5c0-2 1.1-3.5 3.2-3.5 2.3 0 2.8 1.6 2.8 3.9V17" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a class="social-chip" href="#" aria-label="ResearchGate">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 18V6h6a4 4 0 0 1 0 8H5" />
+                  <path d="m11 14 5 4" />
+                  <path d="M14 7h5v11" />
+                </svg>
+                <span>Research</span>
+              </a>
+              <a class="social-chip" href="#" aria-label="Website">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 12h18" />
+                  <path d="M12 3a14.9 14.9 0 0 1 0 18" />
+                  <path d="M12 3a14.9 14.9 0 0 0 0 18" />
+                  <path d="M4.5 7.5h15" />
+                  <path d="M4.5 16.5h15" />
+                </svg>
+                <span>Website</span>
+              </a>
+              <a class="social-chip" href="#" aria-label="Email">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 7h16v10H4z" />
+                  <path d="m4 8 8 6 8-6" />
+                </svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="kicker">Supervisor Information</p>
+            <h2>Open a profile widget for each supervisor to view a short summary and social links.</h2>
+          </div>
+
+          <div class="directory-layout">
+            <div class="person-widget-grid reveal" data-directory="supervisor">
+              <button class="person-widget is-active" type="button" data-person-id="gamal-elsheikh">
+                <span class="person-widget-initials">GS</span>
+                <strong>Prof. Gamal El-Sheikh</strong>
+                <small>Lead Supervisor</small>
+              </button>
+              <button class="person-widget" type="button" data-person-id="asmaa-rady">
+                <span class="person-widget-initials">AR</span>
+                <strong>Ass. Lecturer Asmaa Rady</strong>
+                <small>Co-Supervisor</small>
+              </button>
+            </div>
+
+            <article class="profile-detail-card reveal" data-detail-panel="supervisor">
+              <div class="profile-detail-top">
+                <div class="profile-detail-avatar" data-detail-initials>GS</div>
+                <div>
+                  <p class="detail-label">Selected Supervisor</p>
+                  <h3 data-detail-name>Prof. Gamal El-Sheikh</h3>
+                  <span class="detail-role" data-detail-role>Lead Supervisor</span>
+                </div>
+              </div>
+
+              <p class="detail-summary" data-detail-summary>
+                Guided the project direction with senior academic oversight, supporting the
+                technical quality, presentation standards, and professional framing of the work.
+              </p>
+
+              <div class="detail-points" data-detail-points>
+                <span>Academic leadership</span>
+                <span>Technical review</span>
+                <span>Project supervision</span>
+              </div>
+
+              <div class="social-list detail-socials" data-detail-socials>
+                <a class="social-chip" href="#" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 9v8" />
+                    <path d="M7 6.5v.01" />
+                    <path d="M11 17V9" />
+                    <path d="M11 12.5c0-2 1.1-3.5 3.2-3.5 2.3 0 2.8 1.6 2.8 3.9V17" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a class="social-chip" href="#" aria-label="ResearchGate">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 18V6h6a4 4 0 0 1 0 8H5" />
+                    <path d="m11 14 5 4" />
+                    <path d="M14 7h5v11" />
+                  </svg>
+                  <span>Research</span>
+                </a>
+                <a class="social-chip" href="#" aria-label="Website">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 12h18" />
+                    <path d="M12 3a14.9 14.9 0 0 1 0 18" />
+                    <path d="M12 3a14.9 14.9 0 0 0 0 18" />
+                    <path d="M4.5 7.5h15" />
+                    <path d="M4.5 16.5h15" />
+                  </svg>
+                  <span>Website</span>
+                </a>
+                <a class="social-chip" href="#" aria-label="Email">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 7h16v10H4z" />
+                    <path d="m4 8 8 6 8-6" />
+                  </svg>
+                  <span>Email</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>Supervisor Profile</p>
+        <p>Ready for the real supervisor name, image, and social links.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
