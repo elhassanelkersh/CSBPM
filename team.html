@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSBPM V2 Team</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="serene" class="page-enter">
+  <div class="page-shell">
+    <header class="site-header scrolled">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 48 48"><path d="M10 24c0-7.7 6.3-14 14-14 5.8 0 10.9 3.5 13 8.9"/><path d="M38 24c0 7.7-6.3 14-14 14-5.8 0-10.9-3.5-13-8.9"/><path d="M14 24h6l3-6 4 12 3-6h4"/></svg></span><span class="brand-copy"><strong>CSBPM V2</strong><small>Team Directory</small></span></a>
+        <button class="menu-toggle" id="menu-toggle"><span></span><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links"><a href="index.html">Home</a><a href="overview.html">Overview</a><a href="system.html">System</a><a href="visualization.html">Visualization</a><a href="about.html">About</a><a href="admin.html">Admin</a></nav>
+      </div>
+    </header>
+    <main class="page-main">
+      <div class="container">
+        <section class="content-card page-hero">
+          <p class="eyebrow">Team Directory</p>
+          <h1 class="page-title">Each team member has a separate interactive profile card.</h1>
+          <p class="support-copy">Use the admin page to update names, bios, social links, and pictures. The profile below reflects the stored version for this browser.</p>
+        </section>
+        <section class="directory-layout">
+          <div class="widget-grid" id="team-widget-grid"></div>
+          <article class="detail-card" id="team-detail-card"></article>
+        </section>
+      </div>
+    </main>
+    <footer class="footer-shell"><div class="container footer-grid"><p>Separated team directory page.</p><p class="footer-copy">Contact: <a data-site-email href="mailto:team@csbpm-health.com">team@csbpm-health.com</a></p></div></footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

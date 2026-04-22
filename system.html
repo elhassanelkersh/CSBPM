@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSBPM V2 System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="serene" class="page-enter">
+  <div class="page-shell">
+    <header class="site-header scrolled">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 48 48"><path d="M10 24c0-7.7 6.3-14 14-14 5.8 0 10.9 3.5 13 8.9"/><path d="M38 24c0 7.7-6.3 14-14 14-5.8 0-10.9-3.5-13-8.9"/><path d="M14 24h6l3-6 4 12 3-6h4"/></svg></span><span class="brand-copy"><strong>CSBPM V2</strong><small>System Architecture</small></span></a>
+        <button class="menu-toggle" id="menu-toggle"><span></span><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links"><a href="index.html">Home</a><a href="overview.html">Overview</a><a class="active" href="system.html">System</a><a href="visualization.html">Visualization</a><a href="about.html">About</a><a href="admin.html">Admin</a></nav>
+      </div>
+    </header>
+    <main class="page-main">
+      <div class="container split-grid">
+        <section class="content-card">
+          <p class="eyebrow">System</p>
+          <h1 class="page-title">From sensors to cloud delivery, each layer has its own role.</h1>
+          <p class="support-copy">The project code combines HX710B pressure sensing, MAX30105 pulse and SpO2 acquisition, ECG input, ESP32 control logic, and secure MQTT communication.</p>
+          <div class="tag-row" style="margin-top: 18px;">
+            <span>HX710B</span>
+            <span>MAX30105</span>
+            <span>ECG</span>
+            <span>ESP32</span>
+            <span>HiveMQ</span>
+          </div>
+        </section>
+        <section class="content-card">
+          <h2 class="section-title">Architecture Path</h2>
+          <div class="stats-grid">
+            <div class="stat-box"><strong>Sensor Layer</strong><div>Pressure, pulse oximetry, and ECG inputs.</div></div>
+            <div class="stat-box"><strong>Firmware Layer</strong><div>State machine, filtering, measurement workflow, and calibration.</div></div>
+            <div class="stat-box"><strong>Connectivity Layer</strong><div>Wi-Fi transport and secure publish-subscribe messaging.</div></div>
+            <div class="stat-box"><strong>Presentation Layer</strong><div>Dashboard-ready values, profile pages, and admin-controlled content.</div></div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer-shell"><div class="container footer-grid"><p>Dedicated system page.</p><p class="footer-copy">Contact: <a data-site-email href="mailto:team@csbpm-health.com">team@csbpm-health.com</a></p></div></footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

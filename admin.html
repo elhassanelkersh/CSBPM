@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSBPM V2 Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="serene" class="page-enter">
+  <div class="page-shell">
+    <header class="site-header scrolled">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 48 48"><path d="M10 24c0-7.7 6.3-14 14-14 5.8 0 10.9 3.5 13 8.9"/><path d="M38 24c0 7.7-6.3 14-14 14-5.8 0-10.9-3.5-13-8.9"/><path d="M14 24h6l3-6 4 12 3-6h4"/></svg></span><span class="brand-copy"><strong>CSBPM V2</strong><small>Admin Dashboard</small></span></a>
+        <button class="menu-toggle" id="menu-toggle"><span></span><span></span><span></span></button>
+        <nav class="nav-links" id="nav-links"><a href="index.html">Home</a><a href="overview.html">Overview</a><a href="system.html">System</a><a href="visualization.html">Visualization</a><a href="about.html">About</a><a class="active" href="admin.html">Admin</a></nav>
+      </div>
+    </header>
+    <main class="page-main">
+      <div class="container">
+        <section class="content-card page-hero">
+          <p class="eyebrow">Admin Access</p>
+          <h1 class="page-title">Protected local editing dashboard for the new site version.</h1>
+          <p class="support-copy">Username: <strong>CSBPM</strong> and password: <strong>2026</strong>. Data is stored in encrypted form in this browser for the new `csbpm-v2` site only.</p>
+        </section>
+
+        <section class="login-box" id="login-shell">
+          <form class="form-card" id="login-form">
+            <h2 class="admin-title">Sign In</h2>
+            <div class="field"><label for="username">Username</label><input id="username" value="CSBPM" required></div>
+            <div class="field"><label for="password">Password</label><input id="password" type="password" required></div>
+            <button class="button button-primary" type="submit">Open Admin</button>
+            <div class="status-message" id="login-message"></div>
+          </form>
+        </section>
+
+        <section class="admin-shell admin-hidden" id="admin-shell">
+          <div class="admin-layout">
+            <aside class="admin-card">
+              <h2 class="admin-title">Site Settings</h2>
+              <form id="site-settings-form" class="form-card">
+                <div class="field"><label for="site-title">Site Title</label><input id="site-title" required></div>
+                <div class="field"><label for="site-subtitle">Site Subtitle</label><textarea id="site-subtitle"></textarea></div>
+                <div class="field"><label for="site-email">Contact Email</label><input id="site-email" type="email"></div>
+                <div class="field">
+                  <label>Choose Theme</label>
+                  <div class="theme-row">
+                    <button class="theme-button" type="button" data-theme-value="serene">Serene</button>
+                    <button class="theme-button" type="button" data-theme-value="linen">Linen</button>
+                    <button class="theme-button" type="button" data-theme-value="sage">Sage</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="comfort-input">Comfort Slider</label>
+                  <input class="range-input" id="comfort-input" type="range" min="45" max="100" value="74">
+                  <div class="range-meta">Comfort Level: <span id="comfort-value">74%</span></div>
+                </div>
+                <button class="button button-primary" type="submit">Save Site Settings</button>
+              </form>
+            </aside>
+
+            <section class="admin-card">
+              <h2 class="admin-title">Person Editor</h2>
+              <p class="support-copy">Choose a group, select a person, edit their information, and upload a picture.</p>
+              <form class="form-card" id="editor-form">
+                <div class="settings-grid">
+                  <div class="field">
+                    <label for="group-selector">Group</label>
+                    <select id="group-selector">
+                      <option value="team">Team Members</option>
+                      <option value="supervisors">Supervisors</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="person-selector">Person</label>
+                    <select id="person-selector"></select>
+                  </div>
+                </div>
+                <div class="settings-grid">
+                  <div class="field"><label for="person-name">Name</label><input id="person-name" required></div>
+                  <div class="field"><label for="person-initials">Initials</label><input id="person-initials" maxlength="2" required></div>
+                </div>
+                <div class="field"><label for="person-role">Role</label><input id="person-role" required></div>
+                <div class="field"><label for="person-summary">Summary</label><textarea id="person-summary"></textarea></div>
+                <div class="field"><label for="person-tags">Tags</label><input id="person-tags"><div class="field-help">Separate tags with commas.</div></div>
+                <div class="settings-grid">
+                  <div class="field"><label for="social-facebook">Facebook</label><input id="social-facebook"></div>
+                  <div class="field"><label for="social-instagram">Instagram</label><input id="social-instagram"></div>
+                  <div class="field"><label for="social-linkedin">LinkedIn</label><input id="social-linkedin"></div>
+                  <div class="field"><label for="social-website">Website</label><input id="social-website"></div>
+                  <div class="field"><label for="social-email">Email</label><input id="social-email"></div>
+                </div>
+                <div class="field"><label for="image-upload">Upload Picture</label><input id="image-upload" type="file" accept="image/*"></div>
+                <div class="preview-box" id="preview-box"></div>
+                <button class="button button-primary" type="submit">Save Person</button>
+                <div class="status-message" id="status-message"></div>
+              </form>
+            </section>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer-shell"><div class="container footer-grid"><p>Admin page for the new built structure only.</p><p class="footer-copy">Encrypted local browser storage for demo editing.</p></div></footer>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
